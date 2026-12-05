@@ -1,0 +1,12 @@
+{
+  "plugin_name": "ComfyUI-Lingzhi",
+  "github_url": "https://github.com/zzggi2024/comfyui-lingzhi",
+  "release_time": "2026-12-05 12:12:19",
+  "auth_scope_type": "ACCOUNT",
+  "drm_mode": "strong",
+  "release_id": "0735e5b9b73a4d15bf55a73486e4cc23",
+  "release_version": "20261205121208",
+  "package_hash": "dea2f52a82637007e7d041391f8c4dca2530d51e2363d176c3ed516144591304",
+  "server_url": "https://zhijia88.cn/",
+  "signing_key_id": "cea89f49ac597fda"
+}
